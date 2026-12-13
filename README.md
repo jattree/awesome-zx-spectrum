@@ -157,3 +157,8 @@ rules. Careful additions and concise edits are welcome.
 This repository is licensed under the MIT License. See [LICENSE](LICENSE).
 
 Suggestions, fixes, and carefully chosen additions are welcome.
+
+
+Support Jon’s work on this fork
+
+[![Support JonOverDoesIt on Ko-fi](https://img.shields.io/badge/Support%20JonOverDoesIt-Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/jonoverdoesit)
